@@ -1,5 +1,5 @@
 #!name=All-In-One Unlock
-#!desc=Gộp tất cả: Locket Gold, Spotify Premium, YouTube Premium (PIP + chặn quảng cáo), SoundCloud Go+, Duolingo Super, Bilibili
+#!desc=Gộp tất cả: Locket Gold, Spotify Premium, YouTube Premium (PIP + chặn quảng cáo), SoundCloud Go+, Duolingo Super, Bilibili, Meitu VIP
 #!author=Trần Khoa Điềm
 #!homepage=https://trankhoadiem99er.github.io/shadowrocket/
 #!url=https://trankhoadiem99er.github.io/shadowrocket/all-in-one.module
@@ -46,6 +46,8 @@ spotify-proto = type=http-response, pattern=^https:\/\/spclient\.wg\.spotify\.co
 youtube.response = type=http-response, pattern=^https://youtubei\.googleapis\.com/youtubei/v1/(browse|next|player|search|reel/reel_watch_sequence|guide|account/get_setting|get_watch), requires-body=1, max-size=-1, binary-body-mode=1, engine=script, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/youtube.js, argument="{\"lyricLang\":\"{{{ngôn ngữ dịch lời bài hát}}}\",\"captionLang\":\"{{{ngôn ngữ dịch phụ đề}}}\",\"blockUpload\":{{{chặn nút tải lên}}},\"blockImmersive\":{{{chặn nút chọn đoạn}}},\"enablePIP\":true,\"enableBackgroundPlay\":true,\"unlockResolution\":true,\"debug\":{{{kích hoạt chế độ gỡ lỗi}}}}"
 SoundCloudGo+ = type=http-response, pattern=^https:\/\/api-mobile\.soundcloud\.com\/configuration\/ios, requires-body=1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/soundcloud.js
 duolingo = type=http-response, pattern=^https:\/\/(ios-api-2|goals-api|ios-api-cf)\.duolingo\.com\/.*users.*, requires-body=1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/duolingo.js, timeout=10
+meitu_vip = type=http-response, pattern=^https?:\/\/[\w.-]*meitu\.com\/, requires-body=1, max-size=-1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/meitu.js, timeout=30
+meitu_vip_plus = type=http-response, pattern=^https?:\/\/[\w.-]*(beautyplus|meipai)\.com\/, requires-body=1, max-size=-1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/meitu.js, timeout=30
 cinema_ads = type=http-response, pattern=^https?:\/\/api\.(bilibili|biliapi)\.(com|net)\/pgc\/page\/cinema\/tab\?, requires-body=1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/bilibili.js
 splash_ads = type=http-response, pattern=^https:\/\/app\.bilibili\.com\/x\/v2\/splash\/list, requires-body=1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/bilibili.js
 forced_skin = type=http-response, pattern=^https?:\/\/app\.bilibili\.com\/x\/resource\/show\/skin\?, requires-body=1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/bilibili.js
@@ -59,4 +61,4 @@ tab_customize = type=http-response, pattern=^https?:\/\/app\.bilibili\.com\/x\/r
 mine_customize = type=http-response, pattern=^https?:\/\/app\.bilibili\.com\/x\/v2\/account\/mine, requires-body=1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/bilibili.js
 
 [MITM]
-hostname = %APPEND% api.revenuecat.com,spclient.wg.spotify.com,redirector*.googlevideo.com,*.googlevideo.com,www.youtube.com,s.youtube.com,youtubei.googleapis.com,adservice.google.com,securepubads.g.doubleclick.net,ios-api-2.duolingo.com,goals-api.duolingo.com,ios-api-cf.duolingo.com,api-mobile.soundcloud.com,app.bilibili.com,api.live.bilibili.com,api.vc.bilibili.com,api.bilibili.com,manga.bilibili.com,grpc.biliapi.net,api.biliapi.net
+hostname = %APPEND% api.revenuecat.com,spclient.wg.spotify.com,redirector*.googlevideo.com,*.googlevideo.com,www.youtube.com,s.youtube.com,youtubei.googleapis.com,adservice.google.com,securepubads.g.doubleclick.net,ios-api-2.duolingo.com,goals-api.duolingo.com,ios-api-cf.duolingo.com,api-mobile.soundcloud.com,app.bilibili.com,api.live.bilibili.com,api.vc.bilibili.com,api.bilibili.com,manga.bilibili.com,grpc.biliapi.net,api.biliapi.net,meitu.com,*.meitu.com,beautyplus.com,*.beautyplus.com,meipai.com,*.meipai.com
