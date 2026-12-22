@@ -367,5 +367,78 @@
   }
 })();
 </script>
+
+<!-- ===== ADSTERRA ADS - START ===== -->
+<style id="adf-style">
+#adfBox{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);width:320px;max-width:calc(100vw - 12px);z-index:2147483000;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 12px 36px rgba(0,0,0,.35);font-family:Arial,Helvetica,sans-serif;box-sizing:border-box;visibility:hidden;opacity:0;transition:opacity .35s ease}
+#adfBox.adf-show{visibility:visible;opacity:1}
+#adfBar{display:flex;align-items:center;justify-content:space-between;height:26px;padding:0 4px 0 10px;background:#141414;color:#fff;font-size:11px;letter-spacing:.4px}
+#adfBar span{user-select:none}
+#adfClose{width:34px;height:26px;border:0;background:transparent;color:#fff;font-size:19px;line-height:22px;cursor:pointer;padding:0;flex:none}
+#adfBody{position:relative;cursor:pointer;background:#fff;overflow:hidden}
+#adfNative{width:100%;max-height:190px;overflow:hidden}
+#adfStrip{display:flex;justify-content:center;align-items:center;width:100%;overflow:hidden}
+#adfHit{position:absolute;left:0;top:0;right:0;bottom:0;z-index:9;cursor:pointer;background:transparent}
+@media (max-width:420px){#adfBox{bottom:6px}}
+@media (min-width:820px){#adfBox{width:740px}}
+</style>
+<div id="adfBox" role="complementary" aria-label="Quảng cáo">
+  <div id="adfBar"><span>Quảng cáo</span><button type="button" id="adfClose" aria-label="Đóng">×</button></div>
+  <div id="adfBody">
+    <div id="adfNative"><div id="container-f15c3838e5d5237928041e0e7b684855"></div></div>
+    <div id="adfStrip"></div>
+    <div id="adfHit"></div>
+  </div>
+</div>
+<script>
+(function(){
+  window.__ADF_SMARTLINK__ = "https://araplhn.org/4/f682854b30deb2c169ffcc45d249a043";
+  var wide = window.innerWidth >= 820;
+  var key = wide ? "d3f0733a86d79108f01f65969d02fdc5" : "7176b8e48fc000a6f3ddb85e08c4bd44";
+  window.atOptions = { 'key' : key, 'format' : 'iframe', 'height' : wide ? 90 : 50, 'width' : wide ? 728 : 320, 'params' : {} };
+  var strip = document.getElementById('adfStrip');
+  if(strip){
+    var s = document.createElement('script');
+    s.setAttribute('data-cfasync','false');
+    s.async = true;
+    s.src = 'https://bauval.org/22/' + key;
+    strip.appendChild(s);
+  }
+})();
+</script>
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/f15c3838e5d5237928041e0e7b684855"></script>
+<script data-cfasync="false" src="https://abscloud.org/1/1f0f920a3e92b5ffbbdd8d42a093ee48"></script>
+<script data-cfasync="false" src="https://bauval.org/14/636ba54ed1c488450a1bbdf90ec85a33"></script>
+<script>
+(function(){
+  var box = document.getElementById('adfBox');
+  if(!box) return;
+  var hit = document.getElementById('adfHit');
+  var close = document.getElementById('adfClose');
+  var url = window.__ADF_SMARTLINK__;
+  var closed = false;
+  try { closed = sessionStorage.getItem('adf_closed') === '1'; } catch(e){}
+  if(!closed){
+    setTimeout(function(){ box.classList.add('adf-show'); }, 1500);
+  }
+  if(hit){
+    hit.addEventListener('click', function(ev){
+      ev.preventDefault();
+      ev.stopPropagation();
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }, false);
+  }
+  if(close){
+    close.addEventListener('click', function(ev){
+      ev.preventDefault();
+      ev.stopPropagation();
+      box.classList.remove('adf-show');
+      box.style.display = 'none';
+      try { sessionStorage.setItem('adf_closed','1'); } catch(e){}
+    });
+  }
+})();
+</script>
+<!-- ===== ADSTERRA ADS - END ===== -->
 </body>
 </html>
