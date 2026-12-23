@@ -1,11 +1,5 @@
 #!name=All-In-One Unlock
-#!desc=Gộp tất cả: Locket Gold, Spotify Premium, YouTube Premium (PIP + chặn quảng cáo), SoundCloud Go+, Duolingo Super, Bilibili, Meitu VIP
-#!author=Trần Khoa Điềm
-#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
-#!url=https://trankhoadiem99er.github.io/shadowrocket/all-in-one.module
-# Telegram: https://t.me/trankhoadiem99er
-# Kênh: https://t.me/trankhoadiem
-# TikTok: https://tiktok.com/@trankhoadiem99er
+#!desc=Gộp tất cả: Locket Gold, Spotify Premium, YouTube Premium (PIP + chặn quảng cáo), SoundCloud Go+, Duolingo Super, Bilibili, Meitu VIP, Wink VIP, Nicegram Premium
 
 [General]
 force-http-engine-hosts = *duolingo.com
@@ -59,6 +53,8 @@ live_ads = type=http-response, pattern=^https?:\/\/api\.live\.bilibili\.com\/xli
 dynamic_ads = type=http-response, pattern=^https?:\/\/api\.vc\.bilibili\.com\/dynamic_svr\/v1\/dynamic_svr\/dynamic_(history|new)\?, requires-body=1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/bilibili.js
 tab_customize = type=http-response, pattern=^https?:\/\/app\.bilibili\.com\/x\/resource\/show\/tab, requires-body=1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/bilibili.js
 mine_customize = type=http-response, pattern=^https?:\/\/app\.bilibili\.com\/x\/v2\/account\/mine, requires-body=1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/bilibili.js
+wink_vip = type=http-response, pattern=^https?:\/\/api-sub\.meitu\.com\/v2\/user\/vip_info(_by_group)?\.json, requires-body=1, max-size=-1, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/wink.js, timeout=30
+nicegram_vip = type=http-request, pattern=^https?:\/\/restore-access\.indream\.app\/restoreAccess\?id=\w+, max-size=0, script-path=https://trankhoadiem99er.github.io/shadowrocket/js/nicegram.js, timeout=30
 
 [MITM]
-hostname = %APPEND% api.revenuecat.com,spclient.wg.spotify.com,redirector*.googlevideo.com,*.googlevideo.com,www.youtube.com,s.youtube.com,youtubei.googleapis.com,adservice.google.com,securepubads.g.doubleclick.net,ios-api-2.duolingo.com,goals-api.duolingo.com,ios-api-cf.duolingo.com,api-mobile.soundcloud.com,app.bilibili.com,api.live.bilibili.com,api.vc.bilibili.com,api.bilibili.com,manga.bilibili.com,grpc.biliapi.net,api.biliapi.net,meitu.com,*.meitu.com,beautyplus.com,*.beautyplus.com,meipai.com,*.meipai.com
+hostname = %APPEND% api.revenuecat.com,spclient.wg.spotify.com,redirector*.googlevideo.com,*.googlevideo.com,www.youtube.com,s.youtube.com,youtubei.googleapis.com,adservice.google.com,securepubads.g.doubleclick.net,ios-api-2.duolingo.com,goals-api.duolingo.com,ios-api-cf.duolingo.com,api-mobile.soundcloud.com,app.bilibili.com,api.live.bilibili.com,api.vc.bilibili.com,api.bilibili.com,manga.bilibili.com,grpc.biliapi.net,api.biliapi.net,meitu.com,*.meitu.com,beautyplus.com,*.beautyplus.com,meipai.com,*.meipai.com,restore-access.indream.app
