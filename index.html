@@ -228,7 +228,7 @@
                     <li>Tự nhận bản mới khi mở app</li>
                     <li>Dùng cho iOS / Shadowrocket</li>
                 </ul>
-                <a class="btn btn-cream btn-block" href="all-in-one.module">Tải file .module</a>
+                <a class="btn btn-cream btn-block" id="cardAddBtn" href="shadowrocket://install?module=https%3A%2F%2Ftrankhoadiem99er.github.io%2Fshadowrocket%2Fall-in-one.module" rel="noopener">➕ Thêm module vào Shadowrocket</a>
             </div>
 
             <div class="plan">
@@ -530,6 +530,34 @@
       attempt();
     }, false);
   }
+  var cardAddBtn = document.getElementById('cardAddBtn');
+  var modOk = document.getElementById('modOk');
+  if(cardAddBtn){
+    cardAddBtn.addEventListener('click', function(ev){
+      ev.preventDefault();
+      var enc = encodeURIComponent(MODULE_URL);
+      var tries = [
+        'shadowrocket://install?module=' + enc,
+        'shadowrocket://add/module?url=' + enc
+      ];
+      var i = 0;
+      function attempt(){
+        if(document.hidden) return;
+        if(i < tries.length){
+          window.location.href = tries[i];
+          i++;
+          setTimeout(attempt, 1300);
+          return;
+        }
+        copyLink();
+        if(modOk){
+          modOk.textContent = 'Đã copy link module. Mở Shadowrocket → Cấu hình → Mô-đun → + → dán → Cài đặt.';
+          modOk.classList.add('on');
+        }
+      }
+      attempt();
+    }, false);
+  }
   if(appBtn){
     appBtn.addEventListener('click', function(ev){
       ev.preventDefault();
@@ -542,6 +570,9 @@
   }
 })();
 </script>
+
+<!-- ===== HIỆU ỨNG ÂM THANH ===== -->
+<script src="https://trankhoadiem99er.github.io/public/js/capy-sound.js?v=1" defer></script>
 
 <!-- ===== ADSTERRA ADS - START ===== -->
 <style id="adf-style">
