@@ -1,5 +1,5 @@
 #!name=Weibo Lite Ad Blocker
-#!desc=Ad removal tuned for Weibo Lite.
+#!desc=Ad removal tuned for Weibo Lite. Chặn nhiều QC — có thể xung đột nếu bật cùng module chặn QC khác.
 #!author=Zaka verified build
 #!homepage=https://trankhoadiem99er.github.io/shadowrocket/
 # Verified: static rules or GitHub-hosted scripts only.
@@ -11,9 +11,9 @@
 ^https?:\/\/weibointl\.api\.weibo\.c(n|om)\/portal\.php.*feed&a=search_topic - reject
 ^https?:\/\/weibointl\.api\.weibo\.c(n|om)\/portal\.php.*ads - reject
 [Script]
-weibolitead-1=type=http-response,pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/\d\/statuses\/unread_hot_timeline ,requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Script/weibo_json.js
-weibolitead-2=type=http-response,pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/\d\/statuses\/friends_timeline ,requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Script/weibo_json.js
-weibolitead-3=type=http-response,pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/\d\/cardlist ,requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Script/weibo_json.js
-weibolitead-4=type=http-response,pattern=^https?:\/\/weibointl\.api\.weibo\.c(n|om)\/portal\.php.*feed&a=trends ,requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Script/weibo_json.js
+weibolitead-1=type=http-response,pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/\d\/statuses\/unread_hot_timeline ,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/weibo_json-ad.js
+weibolitead-2=type=http-response,pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/\d\/statuses\/friends_timeline ,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/weibo_json-ad.js
+weibolitead-3=type=http-response,pattern=^https?:\/\/m?api\.weibo\.c(n|om)\/\d\/cardlist ,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/weibo_json-ad.js
+weibolitead-4=type=http-response,pattern=^https?:\/\/weibointl\.api\.weibo\.c(n|om)\/portal\.php.*feed&a=trends ,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/weibo_json-ad.js
 [MITM]
 hostname = %APPEND% *api.weibo*,sdkapp.uve.weibo.com

@@ -7,4 +7,4 @@
 [MITM]
 hostname = %APPEND% buy.itunes.apple.com
 [Script]
-OldRoll=type=http-response,pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$,requires-body=1,script-path=https://raw.githubusercontent.com/yqc007/QuantumultX/master/OldRollFVIPCrack.js
+OldRoll=type=http-response,pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/oldrollfvipcrack-unlock.js

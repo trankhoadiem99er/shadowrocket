@@ -5,6 +5,6 @@
 # Verified: static rules or GitHub-hosted scripts only.
 
 [Script]
-caixin-1=type=http-response,pattern=https?:\/\/ipadcms\.caixin\.com\/tmp\/articles,requires-body=1,script-path=https://github.com/ddgksf2013/MoYu/raw/master/CaiXinZhouKanProCrack.js
+caixin-1=type=http-response,pattern=https?:\/\/ipadcms\.caixin\.com\/tmp\/articles,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/caixinzhoukanprocrack-ad.js
 [MITM]
 hostname= %APPEND% ipadcms.caixin.com

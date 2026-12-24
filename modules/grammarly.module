@@ -7,4 +7,4 @@
 [MITM]
 hostname = %APPEND% subscription.grammarly.com
 [Script]
-Grammarly=type=http-response,pattern=^https?:\/\/subscription\.grammarly\.com\/api\/v1\/subscription$,script-path=https://raw.githubusercontent.com/yqc007/QuantumultX/master/GrammarlyPremiumCrack.js,requires-body=1
+Grammarly=type=http-response,pattern=^https?:\/\/subscription\.grammarly\.com\/api\/v1\/subscription$,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/grammarlypremiumcrack-unlock.js,requires-body=1

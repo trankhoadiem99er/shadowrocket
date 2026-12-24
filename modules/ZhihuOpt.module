@@ -1,5 +1,5 @@
 #!name=Zhihu Cleanup
-#!desc=Cleans feed clutter and recommendation ads.
+#!desc=Cleans feed clutter and recommendation ads. Chặn nhiều QC — có thể xung đột nếu bật cùng module chặn QC khác.
 #!author=Zaka verified build
 #!homepage=https://trankhoadiem99er.github.io/shadowrocket/
 # Verified: static rules or GitHub-hosted scripts only.

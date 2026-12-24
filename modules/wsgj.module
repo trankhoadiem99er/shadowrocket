@@ -7,4 +7,4 @@
 [MITM]
 hostname = %APPEND% api-v3.speedtest.cn
 [Script]
-wsgj-1=type=http-response,pattern=^https:\/\/api-v3\.speedtest\.cn\/user\/info,requires-body=1,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/wsgj.js
+wsgj-1=type=http-response,pattern=^https:\/\/api-v3\.speedtest\.cn\/user\/info,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/wsgj-ad.js

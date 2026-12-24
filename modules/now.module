@@ -5,6 +5,6 @@
 # Verified: static rules or GitHub-hosted scripts only.
 
 [Script]
-now-1=type=http-response,pattern=https://nowapi.navoinfo.cn/h2/user/*,requires-body=1,script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/nowPonder.js
+now-1=type=http-response,pattern=https://nowapi.navoinfo.cn/h2/user/*,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/nowponder-ad.js
 [MITM]
 hostname= %APPEND% nowapi.navoinfo.cn

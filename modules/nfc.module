@@ -1,5 +1,5 @@
 #!name=NFC Card Reader
-#!desc=Read and clone NFC cards.
+#!desc=Read and clone NFC cards. Chặn nhiều QC — có thể xung đột nếu bật cùng module chặn QC khác.
 #!author=Zaka verified build
 #!homepage=https://trankhoadiem99er.github.io/shadowrocket/
 # Verified: static rules or GitHub-hosted scripts only.
@@ -7,4 +7,4 @@
 [MITM]
 hostname= %APPEND% app.mobileto.vip
 [Script]
-nfc-1=type=http-response,pattern=https://app.mobileto.vip/nfc/app/v2/is-vip,requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/main/nfc.js
+nfc-1=type=http-response,pattern=https://app.mobileto.vip/nfc/app/v2/is-vip,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/nfc-ad.js

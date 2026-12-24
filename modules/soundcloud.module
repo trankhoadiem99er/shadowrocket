@@ -1,10 +1,10 @@
 #!name=SoundCloud Go+
-#!desc=Unlocks Go+ quality and ad-free listening.
+#!desc=Unlocks Go+ quality and ad-free listening. Chặn nhiều QC — có thể xung đột nếu bật cùng module chặn QC khác.
 #!author=Zaka verified build
 #!homepage=https://trankhoadiem99er.github.io/shadowrocket/
 # Verified: static rules or GitHub-hosted scripts only.
 
 [Script]
-SoundCloudGo+=type=http-response,pattern=https://api-mobile.soundcloud.com/configuration/ios,requires-body=1,script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/soundcloud.js
+SoundCloudGo+=type=http-response,pattern=https://api-mobile.soundcloud.com/configuration/ios,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/soundcloud-ad.js
 [MITM]
 hostname= %APPEND% api-mobile.soundcloud.com

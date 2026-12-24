@@ -5,6 +5,6 @@
 # Verified: static rules or GitHub-hosted scripts only.
 
 [Script]
-Photomath=type=http-response,pattern=https://lapi.photomath.net/v4/me,requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Crack/poh.js
+Photomath=type=http-response,pattern=https://lapi.photomath.net/v4/me,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/poh-ad.js
 [MITM]
 hostname = %APPEND% lapi.photomath.net

@@ -5,6 +5,6 @@
 # Verified: static rules or GitHub-hosted scripts only.
 
 [Script]
-pixelcut-1=type=http-response,pattern=https://api.revenuecat.com/v1/(receipts|subscribers)/*,requires-body=1,script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/pixelcut.js
+pixelcut-1=type=http-response,pattern=https://api.revenuecat.com/v1/(receipts|subscribers)/*,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/pixelcut-ad.js
 [MITM]
 hostname= %APPEND% api.revenuecat.com

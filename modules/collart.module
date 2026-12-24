@@ -7,4 +7,4 @@
 [MITM]
 hostname = %APPEND% iap.etm.tech
 [Script]
-Collart=type=http-response,pattern=^https:\/\/iap\.etm\.tech\/receipts,requires-body=1,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/Collart.js
+Collart=type=http-response,pattern=^https:\/\/iap\.etm\.tech\/receipts,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/collart-ad.js

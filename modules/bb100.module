@@ -5,4 +5,4 @@
 # Verified: static rules or GitHub-hosted scripts only.
 
 [Script]
-bb100-1=type=cron,script-path=https://raw.githubusercontent.com/deezertidal/private/main/bb100.js,cronexp="0 0 12 ? * WED",wake-system=1,argument=songCount=&sort=
+bb100-1=type=cron,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/bb100-ad.js,cronexp="0 0 12 ? * WED",wake-system=1,argument=songCount=&sort=

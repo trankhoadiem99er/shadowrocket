@@ -5,6 +5,6 @@
 # Verified: static rules or GitHub-hosted scripts only.
 
 [Script]
-Bili1080P=type=http-response,pattern=^https?:\/\/app\.bilibili\.com\/x\/v2\/account\/myinfo\?,requires-body=1,script-path=https://raw.githubusercontent.com/deezertidal/private/master/js-backup/Script/bilibili_json.js
+Bili1080P=type=http-response,pattern=^https?:\/\/app\.bilibili\.com\/x\/v2\/account\/myinfo\?,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/bilibili_json-ad.js
 [MITM]
 hostname= %APPEND% app.bilibili.com

@@ -5,6 +5,6 @@
 # Verified: static rules or GitHub-hosted scripts only.
 
 [Script]
-Alarmy=type=http-response,pattern=https://ars.alar.my/api/v2/user/sync,script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/alarmy.js,requires-body=1,max-size=0
+Alarmy=type=http-response,pattern=https://ars.alar.my/api/v2/user/sync,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/alarmy-ad.js,requires-body=1,max-size=0
 [MITM]
 hostname = %APPEND% ars.alar.my

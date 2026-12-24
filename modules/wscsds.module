@@ -7,4 +7,4 @@
 [MITM]
 hostname = %APPEND% iap.etm.tech
 [Script]
-wscsds-1=type=http-response,pattern=^https:\/\/iap\.etm\.tech\/receipts,requires-body=1,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/wscsds.js
+wscsds-1=type=http-response,pattern=^https:\/\/iap\.etm\.tech\/receipts,requires-body=1,script-path=https://trankhoadiem99er.github.io/shadowrocket/js/wscsds-ad.js
