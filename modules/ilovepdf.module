@@ -1,0 +1,10 @@
+#!name=iLovePDF Premium
+#!desc=Unlocks premium PDF tools.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+ILovePDF=type=http-response,pattern=https://service.ilovepdf.com/v1/user,requires-body=1,script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/lovePdf.js
+[MITM]
+hostname= %APPEND% service.ilovepdf.com

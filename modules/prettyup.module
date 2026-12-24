@@ -1,0 +1,10 @@
+#!name=PrettyUp VIP
+#!desc=Unlocks body and face retouch VIP tools.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+PrettyUp=type=http-response,pattern=^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt,requires-body=1,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/upp.js
+[MITM]
+hostname = %APPEND% buy.itunes.apple.com

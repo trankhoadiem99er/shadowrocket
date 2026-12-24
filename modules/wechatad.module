@@ -1,0 +1,10 @@
+#!name=WeChat Ad Blocker
+#!desc=Blocks ads and promoted posts inside WeChat.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[MITM]
+hostname = %APPEND% mp.weixin.qq.com
+[Script]
+wechatad-1=type=http-response,pattern=^https?:\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad,requires-body=1,script-path=https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/File/Wechat.js

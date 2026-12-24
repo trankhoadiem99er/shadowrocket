@@ -1,0 +1,13 @@
+#!name=7-Minute HIIT
+#!desc=Premium workout routines.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+seven-1=type=http-response,pattern=^https:\/\/api\.sevenworkouts\.com\/api\/v(\d)\/(verify-purchases|account/verify-purchases),requires-body=1,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/Seven.js
+[URL Rewrite]
+^https:\/\/api\.sevenworkouts\.com\/api\/v1\/account\/subscription-purchases - reject
+^https:\/\/api\.sevenworkouts\.com\/api\/v1\/buyers\/ - reject
+[MITM] 
+hostname = %APPEND% api.sevenworkouts.com

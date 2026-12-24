@@ -1,0 +1,10 @@
+#!name=Photoshop Express
+#!desc=Opens premium Photoshop Express features.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[MITM]
+hostname = %APPEND% lcs-mobile-cops.adobe.io
+[Script]
+PhotoshopExpress=type=http-response,pattern=^https:\/\/lcs-mobile-cops\.adobe\.io\/mobile_profile,requires-body=1,script-path=https://raw.githubusercontent.com/litieyin/AD_VIP/main/Script/photoshop.js

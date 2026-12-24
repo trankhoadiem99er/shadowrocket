@@ -1,0 +1,10 @@
+#!name=Fabulous Premium
+#!desc=Premium habit routines.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+FabulousPremium=type=http-response,pattern=https://buy.itunes.apple.com/verifyReceipt,requires-body=1,script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/fabulous.js
+[MITM]
+hostname= %APPEND% buy.itunes.apple.com

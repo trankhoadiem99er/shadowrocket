@@ -1,0 +1,10 @@
+#!name=Keep VIP
+#!desc=Unlocks Keep training plans.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+keep=type=http-response,pattern=^https:\/\/api\.gotokeep\.com,requires-body=1,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/keep.js
+[MITM] 
+hostname = %APPEND% api.gotokeep.com

@@ -1,0 +1,10 @@
+#!name=Musixmatch Premium
+#!desc=Unlocks lyrics features in Musixmatch.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+musixmatch-1=type=http-response,pattern=https://apic.musixmatch.com/ws/1.1/config.get,requires-body=1,script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/musixmatch.js
+[MITM]
+hostname= %APPEND% apic.musixmatch.com

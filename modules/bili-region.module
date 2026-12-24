@@ -1,0 +1,10 @@
+#!name=Bilibili Region Unlock
+#!desc=Opens region-restricted Bilibili content.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[MITM]
+hostname = %APPEND% ap?.bili*i.com, ap?.bili*i.net
+[Script]
+bili-region-1=type=http-response,pattern=^https:\/\/ap(p|i)\.bili(bili|api)\.(com|net)\/(pgc\/view\/v\d\/app\/season|x\/v\d\/search\/defaultwords)\?access_key ,script-path=https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/Bili_Auto_Regions.js, requires-body=true

@@ -1,0 +1,10 @@
+#!name=Cubox Pro
+#!desc=Premium read-later and highlight tools.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+Cubox=type=http-response,pattern=^https:\/\/cubox\.pro\/c\/api\/userInfo,requires-body=1,max-size=0,script-path= https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/cubox.js
+[MITM]
+hostname = %APPEND% cubox.pro

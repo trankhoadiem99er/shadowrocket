@@ -1,0 +1,10 @@
+#!name=XMind VIP
+#!desc=Unlocks XMind pro themes and export.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+xmind-1=type=http-response,pattern=https?:\/\/www\.xmind\.(cn|net|app)\/\_res\/devices,script-path=https://raw.githubusercontent.com/I-am-R-E/Functional-Store-Hub/Master/Xmind/Script/Xmind.js,requires-body=true, timeout=10, tag=XMind Mind Map
+[MITM]
+hostname = %APPEND% www.xmind.cn, www.xmind.net,www.xmind.app

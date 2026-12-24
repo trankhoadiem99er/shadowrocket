@@ -1,0 +1,10 @@
+#!name=VivaCut VIP
+#!desc=Unlocks VIP export and templates in VivaCut.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+Vivacut=type=http-response,pattern=^https:\/\/medi\.dxzzy321\.top\/api\/rest\/commerce\/integrate\/vip\/perform,requires-body=1,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/vivacut.js
+[MITM] 
+hostname = %APPEND% medi.dxzzy321.top

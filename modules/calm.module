@@ -1,0 +1,10 @@
+#!name=Calm Premium
+#!desc=Unlocks Calm sleep and meditation library.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+calm-1= type=http-response,pattern=https://api.calm.com/(me|device|ios/receipt),requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/Alex0510/Eric/Alex0510/surge/surge/Script/caml.js,script-update-interval=0
+[MITM]
+hostname= %APPEND% api.calm.com

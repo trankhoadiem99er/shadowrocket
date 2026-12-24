@@ -1,0 +1,8 @@
+#!name=QQ Music Chart
+#!desc=Top songs widget for QQ Music.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+qm-1=type=cron,script-path=https://raw.githubusercontent.com/deezertidal/private/main/qm.js,cronexp="15 15 15 ? * *",wake-system=1,argument=""

@@ -1,0 +1,10 @@
+#!name=Caixin VIP
+#!desc=Opens paywalled Caixin articles.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+caixin-1=type=http-response,pattern=https?:\/\/ipadcms\.caixin\.com\/tmp\/articles,requires-body=1,script-path=https://github.com/ddgksf2013/MoYu/raw/master/CaiXinZhouKanProCrack.js
+[MITM]
+hostname= %APPEND% ipadcms.caixin.com

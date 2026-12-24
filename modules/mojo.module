@@ -1,0 +1,10 @@
+#!name=Mojo Pro
+#!desc=Premium story templates in Mojo.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+mojo-1=type=http-response,pattern=https://api.revenuecat.com/v1/(receipts|subscribers)/*,requires-body=1,script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/mojo.js
+[MITM]
+hostname= %APPEND% api.revenuecat.com

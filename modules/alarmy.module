@@ -1,0 +1,10 @@
+#!name=Alarmy Premium
+#!desc=Unlocks premium alarm missions.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+Alarmy=type=http-response,pattern=https://ars.alar.my/api/v2/user/sync,script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/alarmy.js,requires-body=1,max-size=0
+[MITM]
+hostname = %APPEND% ars.alar.my

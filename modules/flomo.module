@@ -1,0 +1,10 @@
+#!name=Flomo Pro
+#!desc=Unlocks Flomo pro membership features.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[MITM]
+hostname = %APPEND% flomoapp.com
+[Script]
+Flomo=type=http-response,pattern=^https:\/\/flomoapp\.com\/api\/v1\/user\/me,requires-body=1,script-path=https://raw.githubusercontent.com/89996462/Quantumult-X/main/ycdz/flomo.js

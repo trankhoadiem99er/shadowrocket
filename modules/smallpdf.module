@@ -1,0 +1,10 @@
+#!name=SmallPDF Pro
+#!desc=Unlocks Pro PDF conversions.
+#!author=Zaka verified build
+#!homepage=https://trankhoadiem99er.github.io/shadowrocket/
+# Verified: static rules or GitHub-hosted scripts only.
+
+[Script]
+smallpdf-1=type=http-response,pattern=https://pro.smallpdf.com/pro/account,requires-body=1,script-path=https://raw.githubusercontent.com/Marol62926/MarScrpt/main/smallpdf.js
+[MITM]
+hostname= %APPEND% pro.smallpdf.com
